@@ -9,6 +9,7 @@ import {
   NuxtIcon,
   PostgreSQLIcon,
   PostmanIcon,
+  PythonIcon,
   ReactIcon,
   RestIcon,
   TailwindCSSIcon,
@@ -39,6 +40,7 @@ const iconByTech: Record<string, string> = {
   Postman: PostmanIcon,
   'Nest.js': NestIcon,
   'Django REST': RestIcon,
+  Python: PythonIcon,
 };
 
 export type TechChip = { name: string; icon: string };
@@ -58,7 +60,7 @@ const group = (category: string, names: string[]): TechGroup => ({
 });
 
 export const techGroups: TechGroup[] = [
-  group('Lenguajes', ['TypeScript', 'JavaScript', 'HTML', 'CSS']),
+  group('Lenguajes', ['TypeScript', 'JavaScript', 'Python', 'HTML', 'CSS']),
   group('Frontend', ['React', 'Next.js', 'Vue', 'Tailwind CSS']),
   group('Backend', ['Nest.js', 'Django REST', 'PostgreSQL']),
   group('Herramientas', ['Git', 'Docker', 'Postman']),

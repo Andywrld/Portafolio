@@ -10,7 +10,7 @@ import fallbackAvatar from '@/assets/images/356835990-a3c7ac81-9cff-4e51-8eee-21
 export const profile = {
   name: 'Andy Torres',
   /** Standalone on purpose: not tied to a current employer. */
-  role: 'Desarrollador Frontend & Líder Técnico',
+  role: 'Desarrollador Full Stack & Líder Técnico',
   /** Drives the availability marker next to the role. */
   available: true,
   email: 'andy18wrld@gmail.com',
@@ -24,7 +24,7 @@ export const profile = {
   fallbackAvatar,
 
   bio: [
-    'Desarrollador frontend enfocado en arquitectura de interfaces: sistemas de componentes que un equipo puede sostener sin pelearse con ellos.',
+    'Desarrollador full stack enfocado en arquitectura: APIs, datos e interfaces que un equipo puede sostener sin pelearse con ellas.',
     'Me interesan los problemas que se notan en producción — tiempos de carga, deuda técnica, código que se vuelve difícil de cambiar. Ahí es donde el diseño y la ingeniería se tocan.',
   ],
 

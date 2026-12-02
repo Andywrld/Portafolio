@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'Andy Torres — Frontend & Líder Técnico';
+const DEFAULT_TITLE = 'Andy Torres — Full Stack & Líder Técnico';
 
 /**
  * Sets the tab title for a route and restores the default on the way out, so a

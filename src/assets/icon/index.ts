@@ -14,6 +14,7 @@ import RestIcon from './DjangoREST.svg';
 import Next from './nextjs_icon_dark.svg';
 import VueIcon from './Vue.svg';
 import NuxtIcon from './Nuxt.svg';
+import PythonIcon from './Python.svg';
 
 export {
   HTMLIcon,
@@ -31,4 +32,5 @@ export {
   Next,
   VueIcon,
   NuxtIcon,
+  PythonIcon,
 };
