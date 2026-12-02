@@ -1,6 +1,7 @@
 import bankFlowCover from '@/assets/images/Bank-Flow.webp';
 import maxiHabanaCover from '@/assets/images/maxihabana.webp';  
 import meteoCover from '@/assets/images/meteo-portal.webp';
+import voypatiCover from '@/assets/images/voypati.webp';
 import { chipsFor, type TechChip } from './tech';
 
 export type ProjectStatus = 'live' | 'archived' | 'wip';
@@ -101,6 +102,43 @@ const maxiHabana = (stackVariant: StackVariant): Project => ({
 });
 
 export const projects: Project[] = [
+  {
+    slug: 'voypati',
+    name: 'Voypati',
+    year: '2026',
+    status: 'live',
+    tagline:
+      'Tienda online, taxi y envíos express en Cuba: catálogo, pedidos, paneles internos y apps en una sola plataforma.',
+    cover: {
+      src: voypatiCover,
+      alt: 'Un taxi de Voypati frente a la tienda y el mapa de entregas',
+    },
+    chips: chipsFor(['Python', 'Django REST', 'TypeScript', 'Next.js', 'Docker']),
+    role: 'Desarrollo full stack y despliegue',
+    context: 'Voypati',
+    overview:
+      'Voypati reúne en una sola plataforma la tienda online, el servicio de taxi y los envíos express de Cuba. El trabajo no era sumar pantallas: pedidos, combos, devoluciones y precios en USD y CUP tenían que cuadrar entre la tienda, los paneles internos y la app móvil. Por eso los totales y las reglas de cobro viven en el backend, y cada cliente —web, paneles o app— consume el mismo contrato.',
+    features: [
+      'Catálogo con categorías, colecciones y combos, filtrado y ordenado desde el backend.',
+      'Flujo de compra con carrito persistente, checkout y precios en USD y CUP.',
+      'Órdenes con devoluciones y total a pagar calculado en el servidor, no en el cliente.',
+      'Paneles internos para pedidos, productos, variantes, precios, almacén y caja.',
+      'Servicio de taxi y envíos express integrados en la misma plataforma.',
+      'Apps de cliente y conductor publicadas en Google Play y App Store, más el punto de venta interno.',
+    ],
+    stack: [
+      'Django + Django REST Framework para pedidos, combos, devoluciones y envíos',
+      'Astro + React en la tienda pública',
+      'Next.js y React + TypeScript en los paneles internos',
+      'Python para el modelo de precios de carga',
+      'Flutter en las apps de cliente, conductor y punto de venta',
+      'Docker para staging y producción',
+    ],
+    links: {
+      demo: 'https://voypati.com/',
+      note: 'Repositorios privados; el sitio en producción es público.',
+    },
+  },
   maxiHabana('next'),
   {
     slug: 'portal-meteorologico-insmet',

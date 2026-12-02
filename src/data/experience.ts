@@ -12,11 +12,24 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
+    company: 'Voypati',
+    position: 'Desarrollador Full Stack',
+    type: 'Tiempo completo',
+    period: 'Oct 2026 — Actualidad',
+    current: true,
+    bullets: [
+      'Desarrollo full stack de la plataforma: tienda online, taxi y envíos express en una sola app para Cuba, hoy en producción.',
+      'Mantuve la API en Django que sostiene catálogo, pedidos, devoluciones y combos, con los totales y las reglas de cobro calculados en el backend.',
+      'Implementé paneles internos en Next.js y React para pedidos, productos, almacén y caja, y el checkout con precios en USD y CUP.',
+      'Aporté al modelo de precios de carga en Python, con features por zona, peso y vehículo, y desplegué a staging y producción verificando cada entrega.',
+    ],
+  },
+  {
     company: 'Jade Technology Group',
     position: 'Desarrollador Fullstack',
     type: 'Tiempo completo',
-    period: 'Jul 2026 — Actualidad',
-    current: true,
+    period: 'Jul 2026 — Sep 2026',
+    current: false,
     bullets: [
       'Desarrollo fullstack de MaxiHabana, el supermercado online de la empresa, hoy en producción.',
       'Construí el catálogo, la navegación por categorías y el flujo de compra sobre Next.js con App Router, cuidando el rendimiento en conexiones lentas.',
