@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "cv:build": "tsx scripts/build-cv.ts",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -28,9 +29,12 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.22",
     "globals": "^16.4.0",
+    "pdfkit": "^0.21.0",
+    "tsx": "^4.23.18",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.45.0",
-    "vite": "npm:rolldown-vite@7.1.14"
+    "vite": "npm:rolldown-vite@7.1.14",
+    "wawoff2": "^2.0.1"
   },
   "overrides": {
     "vite": "npm:rolldown-vite@7.1.14"

@@ -1,4 +1,3 @@
-import bankFlowCover from '@/assets/images/Bank-Flow.webp';
 import maxiHabanaCover from '@/assets/images/maxihabana.webp';  
 import meteoCover from '@/assets/images/meteo-portal.webp';
 import voypatiCover from '@/assets/images/voypati.webp';
@@ -113,7 +112,7 @@ export const projects: Project[] = [
       src: voypatiCover,
       alt: 'Un taxi de Voypati frente a la tienda y el mapa de entregas',
     },
-    chips: chipsFor(['Python', 'Django REST', 'TypeScript', 'Next.js', 'Docker']),
+    chips: chipsFor(['Python', 'Django REST', 'TypeScript', 'Next.js', 'Flutter', 'Docker']),
     role: 'Desarrollo full stack y despliegue',
     context: 'Voypati',
     overview:
@@ -139,7 +138,62 @@ export const projects: Project[] = [
       note: 'Repositorios privados; el sitio en producción es público.',
     },
   },
+  {
+    slug: 'millos-pos',
+    name: 'Millos POS',
+    year: '2026',
+    status: 'live',
+    tagline:
+      'Punto de venta completo: caja que sigue vendiendo sin conexión, inventario por sucursal, compras, tesorería y reportes.',
+    chips: chipsFor(['Django REST', 'React', 'TypeScript', 'React Native', 'Tailwind CSS']),
+    role: 'Creador de la plataforma y desarrollo full stack',
+    context: 'Producto propio',
+    overview:
+      'Millos POS junta en un mismo sistema la caja, el inventario y la administración del negocio. La venta no puede depender de la conexión: la caja sigue vendiendo sin internet y sincroniza cuando vuelve. Sirve a varios negocios a la vez, cada uno con sus datos aislados.',
+    features: [
+      'Caja con lector de código de barras, impresión térmica, pago en efectivo, tarjeta o mixto, y apertura y cierre.',
+      'Ventas sin conexión, sincronizadas al recuperar la red.',
+      'Inventario por sucursal, con transferencias y mermas.',
+      'Compras, pedidos, apartados y devoluciones.',
+      'Reportes y tesorería con tasas de cambio.',
+      'Aplicación móvil y soporte multinegocio con datos aislados.',
+    ],
+    stack: [
+      'Django + Django REST Framework en la API',
+      'React · TypeScript · Vite en el panel del negocio',
+      'TanStack Query, Zustand y React Hook Form + Zod',
+      'React Native con Expo en la app móvil',
+      'Tailwind CSS para el sistema visual',
+      'Astro en el sitio público',
+    ],
+    links: {
+      demo: 'https://millossoft.com/',
+    },
+  },
   maxiHabana('next'),
+  {
+    slug: 'tecopos',
+    name: 'TecoPOS',
+    year: '2025 — 2026',
+    status: 'live',
+    tagline:
+      'Ventas, inventario, tienda online y fidelización para negocios en una sola plataforma.',
+    chips: [],
+    role: 'Líder Técnico Frontend',
+    context: 'Tecopos · Sep 2025 — Jul 2026',
+    overview:
+      'TecoPOS reúne en una plataforma las ventas, el inventario, la tienda online y la fidelización de un negocio. Fui responsable técnico del frontend: planificación, estimaciones, revisión de pull requests y apoyo al equipo. Consolidé una arquitectura de componentes reutilizables y lideré refactorizaciones que bajaron la tasa de errores recurrentes en producción.',
+    features: [
+      'Gestión de ventas.',
+      'Control de inventario.',
+      'Tienda online para el negocio.',
+      'Fidelización de clientes.',
+    ],
+    stack: ['Vite para el build: la migración redujo el bundle de producción de 6 MB a 3 MB'],
+    links: {
+      demo: 'https://www.tecopos.com/',
+    },
+  },
   {
     slug: 'portal-meteorologico-insmet',
     name: 'Portal Meteorológico INSMET',
@@ -175,40 +229,6 @@ export const projects: Project[] = [
     links: {
       demo: 'https://meteo.dev.citmatel.cu/',
       note: 'El portal está alojado en infraestructura nacional: solo es accesible desde Cuba.',
-    },
-  },
-  {
-    slug: 'bankflow',
-    name: 'BankFlow',
-    year: '2025',
-    status: 'live',
-    tagline:
-      'Simulador de banca digital: apertura de cuentas, ingresos y retiros con validación en tiempo real e historial por usuario.',
-    cover: {
-      src: bankFlowCover,
-      alt: 'Resumen de BankFlow con los saldos agrupados por moneda y el listado de cuentas del usuario',
-    },
-    chips: chipsFor(['React', 'TypeScript', 'Tailwind CSS']),
-    role: 'Desarrollo completo',
-    context: 'Prueba técnica',
-    overview:
-      'Una prueba técnica que traté como producto. El enunciado pedía cuentas y movimientos; lo interesante era la parte que no pedía: dónde vive el dinero en el estado, qué pasa cuando una operación falla a mitad de camino, y cómo se le dice eso a alguien que está mirando su saldo.',
-    features: [
-      'Apertura de cuentas y operaciones de ingreso y retiro con validación en tiempo real antes de enviar.',
-      'Historial financiero por usuario, ordenado y consultable.',
-      'Arquitectura modular por dominio: cada operación conoce su propio estado y sus propios errores.',
-      'Estados de carga, error y vacío diseñados, no improvisados — la pantalla nunca queda en blanco sin explicación.',
-    ],
-    stack: [
-      'React · TypeScript · Vite',
-      'React Query para sincronización con la API',
-      'Zustand para estado de sesión y UI',
-      'Tailwind CSS para el sistema visual',
-      'MockAPI como backend de la prueba',
-    ],
-    links: {
-      demo: 'https://prueba-tecnica-frontend-simulacion.vercel.app/',
-      repo: 'https://github.com/Andywrld/Prueba--Tecnica-Frontend-Simulacion-de-Cuentas-Bancarias-',
     },
   },
 ];
