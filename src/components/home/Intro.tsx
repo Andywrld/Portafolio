@@ -73,24 +73,7 @@ export const Intro = () => {
             />
           </h1>
 
-          <p className='mt-0.5 flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground'>
-            {profile.role}
-            {profile.available && (
-              <span className='inline-flex items-center gap-1.5 text-xs font-medium text-primary'>
-                <span className='relative flex size-1.5'>
-                  <span
-                    aria-hidden
-                    className='absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-70 motion-reduce:animate-none'
-                  />
-                  <span
-                    aria-hidden
-                    className='relative inline-flex size-1.5 rounded-full bg-primary'
-                  />
-                </span>
-                Disponible
-              </span>
-            )}
-          </p>
+          <p className='mt-0.5 text-sm text-muted-foreground'>{profile.role}</p>
 
           <div className='mt-1 flex items-center gap-1.5'>
             <a

@@ -15,6 +15,8 @@ import Next from './nextjs_icon_dark.svg';
 import VueIcon from './Vue.svg';
 import NuxtIcon from './Nuxt.svg';
 import PythonIcon from './Python.svg';
+import FlutterIcon from './Flutter.svg';
+import ReactNativeIcon from './ReactNative.svg';
 
 export {
   HTMLIcon,
@@ -33,4 +35,6 @@ export {
   VueIcon,
   NuxtIcon,
   PythonIcon,
+  FlutterIcon,
+  ReactNativeIcon,
 };

@@ -1,6 +1,7 @@
 import {
   CSSIcon,
   DockerIcon,
+  FlutterIcon,
   GitIcon,
   HTMLIcon,
   JavaScriptIcon,
@@ -11,6 +12,7 @@ import {
   PostmanIcon,
   PythonIcon,
   ReactIcon,
+  ReactNativeIcon,
   RestIcon,
   TailwindCSSIcon,
   TypeScriptIcon,
@@ -41,6 +43,8 @@ const iconByTech: Record<string, string> = {
   'Nest.js': NestIcon,
   'Django REST': RestIcon,
   Python: PythonIcon,
+  Flutter: FlutterIcon,
+  'React Native': ReactNativeIcon,
 };
 
 export type TechChip = { name: string; icon: string };
@@ -62,6 +66,7 @@ const group = (category: string, names: string[]): TechGroup => ({
 export const techGroups: TechGroup[] = [
   group('Lenguajes', ['TypeScript', 'JavaScript', 'Python', 'HTML', 'CSS']),
   group('Frontend', ['React', 'Next.js', 'Vue', 'Tailwind CSS']),
+  group('Móvil', ['Flutter', 'React Native']),
   group('Backend', ['Nest.js', 'Django REST', 'PostgreSQL']),
   group('Herramientas', ['Git', 'Docker', 'Postman']),
 ];

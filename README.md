@@ -39,6 +39,9 @@ npm run preview
 
 # Linter
 npm run lint
+
+# Regenerar el CV (public/Cv-Andy.pdf)
+npm run cv:build
 ```
 
 Si utilizas pnpm o Bun, sustituye los comandos anteriores por `pnpm` o `bun` respectivamente.
@@ -59,9 +62,13 @@ Si utilizas pnpm o Bun, sustituye los comandos anteriores por `pnpm` o `bun` res
 
 ## Personalización
 
-- Actualiza la información profesional en `src/components/experience/Experience.tsx`.
-- Modifica los proyectos destacados en `src/components/proje/Experience-Project.tsx`.
-- Ajusta enlaces y datos de contacto en `src/components/Hero/Hero.tsx` y `src/components/getInTouch`.
+- Actualiza la experiencia profesional en `src/data/experience.ts`.
+- Modifica los proyectos del sitio en `src/data/projects.ts`.
+- Ajusta el perfil, los enlaces y los datos de contacto en `src/data/profile.ts`.
+
+## CV
+
+`npm run cv:build` genera `public/Cv-Andy.pdf`, una sola hoja A4. La experiencia sale de `src/data/experience.ts` (la misma que muestra el sitio; `cvBullets` es la versión condensada para el PDF) y el resto del contenido —perfil, contacto, habilidades, educación y proyectos— vive en `src/data/cv.ts`. Si el contenido no cabe en una página, el comando falla y conserva el PDF anterior.
 
 ## Despliegue
 

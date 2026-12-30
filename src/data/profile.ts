@@ -11,8 +11,6 @@ export const profile = {
   name: 'Andy Torres',
   /** Standalone on purpose: not tied to a current employer. */
   role: 'Desarrollador Full Stack & Líder Técnico',
-  /** Drives the availability marker next to the role. */
-  available: true,
   email: 'andy18wrld@gmail.com',
   phone: '+53 56870848',
 
@@ -24,7 +22,7 @@ export const profile = {
   fallbackAvatar,
 
   bio: [
-    'Desarrollador full stack enfocado en arquitectura: APIs, datos e interfaces que un equipo puede sostener sin pelearse con ellas.',
+    'Desarrollador full stack enfocado en arquitectura: APIs, datos e interfaces web y móviles que un equipo puede sostener sin pelearse con ellas.',
     'Me interesan los problemas que se notan en producción — tiempos de carga, deuda técnica, código que se vuelve difícil de cambiar. Ahí es donde el diseño y la ingeniería se tocan.',
   ],
 
